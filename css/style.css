@@ -1,0 +1,164 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 50px;
+    background-color: white;
+}
+
+.menu{
+    display: flex;
+    justify-content: center;
+    width: 700px;
+}
+
+.menu a{
+    text-decoration: none;
+    color: black;
+    background-color: peru;
+    border: 1px solid black;
+    padding: 20px 0;
+    width: 200px;ectrónico.
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.espacio{
+    width: 180px;
+    background-color: black;
+    border: 1px solid black;
+}
+
+.menu a:hover{
+    background-color: chocolate;
+}
+/* ==========================================
+   ESTILOS GENERALES COMPARTIDOS (estilos.css)
+   ========================================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Menú de Navegación */
+nav {
+    width: 100%;
+    max-width: 900px;
+    display: flex;
+    margin-top: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav a {
+    flex: 1;
+    text-align: center;
+    padding: 12px 0;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    font-size: 15px;
+    border: 1px solid #ccc;
+    background-color: #eeb886; /* Color salmón/naranja claro original */
+    transition: background-color 0.2s;
+}
+
+/* Pestaña Activa de la página actual */
+nav a.active {
+    background-color: #4a804d; /* Color verde exacto de la pantalla */
+    color: white;
+    font-weight: bold;
+}
+
+nav a:hover:not(.active) {
+    filter: brightness(0.95);
+}
+
+/* Estructura del Bloque de Contenido o Formulario */
+.container {
+    width: 100%;
+    max-width: 700px;
+    background-color: #d5cfbd;
+    margin-top: 40px;
+    padding: 30px;
+   
+}
+
+/* Encabezado del Formulario con la línea azul lateral de la imagen */
+.form-header {
+    border-left: 4px solid #0073aa; /* Línea azul lateral */
+    padding-left: 15px;
+    margin-bottom: 25px;
+    background-color: #ffffff;
+}
+
+.form-header h2 {
+    font-size: 16px;
+    color: #444;
+    font-weight: normal;
+}
+
+/* Elementos del Formulario */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #555;
+
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 2px;
+    font-size: 14px;
+    background-color: #fafafa;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #0073aa;
+    background-color: #fff;
+}
+
+.info-text {
+    font-size: 12px;
+    color: #ac8080;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+.btn-submit {
+    background-color: #00a0d2; /* Botón Registrarse azul */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 3px;
+    transition: background-color 0.2s;
+}
+
+.btn-submit:hover {
+    background-color: #0085ba;
+}
+.container1{
+    background-color: #FFFFFF;
+    padding: 60px;
+}
